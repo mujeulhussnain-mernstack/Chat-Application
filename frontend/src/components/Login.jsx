@@ -17,7 +17,7 @@ const Login = () => {
     };
     try {
       const res = await axios.post(
-        "http://localhost:2020/api/v1/user/login",
+        "https://real-time-chat-application-0bdh.onrender.com/api/v1/user/login",
         user,
         {
           headers: { "Content-Type": "application/json" },

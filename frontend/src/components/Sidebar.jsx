@@ -14,7 +14,7 @@ const Sidebar = () => {
   const logoutHandler = async () => {
     try {
       axios.defaults.withCredentials = true;
-      const res = await axios.get("http://localhost:2020/api/v1/user/logout")
+      const res = await axios.get("https://real-time-chat-application-0bdh.onrender.com/api/v1/user/logout")
       if (res.data.success) {
         toast.success(res.data.message)
         navigate("/login")

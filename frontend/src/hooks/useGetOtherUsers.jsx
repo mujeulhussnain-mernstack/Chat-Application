@@ -8,7 +8,7 @@ const useGetOtherUsers = () => {
     const fetchOtherUsers = async () => {
       try {
         axios.defaults.withCredentials = true;
-        const res = await axios.get("http://localhost:2020/api/v1/user/");
+        const res = await axios.get("https://real-time-chat-application-0bdh.onrender.com/api/v1/user/");
         dispatch(setOhterUsers(res.data))
       } catch (error) {
         console.log(error);

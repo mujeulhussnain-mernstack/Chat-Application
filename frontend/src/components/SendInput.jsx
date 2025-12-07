@@ -12,7 +12,7 @@ const SendInput = () => {
     e.preventDefault();
     try {
       const res = await axios.post(
-        `http://localhost:2020/api/v1/message/send/${setlectedUser?._id}`,
+        `https://real-time-chat-application-0bdh.onrender.com/api/v1/message/send/${setlectedUser?._id}`,
         { message: message.current.value },
         {
           headers: {
