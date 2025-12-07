@@ -20,7 +20,7 @@ function App() {
   useEffect(() => {
     let socket;
     if (authUser) {
-      socket = io("http://localhost:2020", {
+      socket = io("https://real-time-chat-application-0bdh.onrender.com", {
         query: { userId: authUser._id },
       });
       dispatch(setSocket(socket));
